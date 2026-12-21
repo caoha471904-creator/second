@@ -1,0 +1,6 @@
+{
+  "name": "VÉLO LEATHER — Ví Da Thủ Công Cao Cấp",
+  "description": "Thương hiệu ví da thủ công cao cấp tại Việt Nam. 100% da bò thật khâu tay tinh xảo, bảo hành 2 năm, miễn phí giao hàng toàn quốc và đổi trả trong 30 ngày.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
